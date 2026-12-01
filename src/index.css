@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-arabic: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+    --font-japanese: "Klee One", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  }
+
+  html {
+    font-family: var(--font-arabic);
+    direction: rtl;
+  }
+
+  body {
+    background-color: #F6F5F0;
+    color: #1A2228;
+    min-height: 100vh;
+  }
+}
+
+.font-jp {
+  font-family: var(--font-japanese);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth stroke drawing animation */
+@keyframes drawStroke {
+  from {
+    stroke-dashoffset: 100;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.kana-stroke-animate {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: drawStroke var(--stroke-duration, 520ms) cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: var(--stroke-delay, 0ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kana-stroke-animate {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}

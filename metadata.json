@@ -1,0 +1,6 @@
+{
+  "name": "كانا — تعلّم الهيراغانا والكاتاكانا",
+  "description": "تطبيق تفاعلي باللغة العربية لتعلّم قراءة وكتابة وحفظ حروف الهيراغانا والكاتاكانا اليابانية خطوة بخطوة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
